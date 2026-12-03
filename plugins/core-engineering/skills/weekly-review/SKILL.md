@@ -7,7 +7,7 @@ description: >
 
 # Weekly review
 
-End-of-week / retro. Ad-hoc any window → `summarizing-my-work`. Three buckets: net-new / bugfix / tech-debt. Synthesis, not a changelog. Voice: `copy-voice` / `cleaning-ai-copy`.
+End-of-week / retro. Ad-hoc any window → `summarizing-my-work`. Three buckets: net-new / bugfix / tech-debt. Synthesis, not a changelog. Voice: `copy-voice` / `deslop check`.
 
 ## Pairs with
 

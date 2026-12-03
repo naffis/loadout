@@ -45,7 +45,7 @@ A 200-line checklist the model already knows **hurts**: it burns attention and g
 - `description`: third person, **short and narrow**. Hard cap 1024; house target **≤280 chars** (doctor warns above 400). One clause of WHAT + a **narrow WHEN** (named phrases, slash name). At most **one** neighbor anti-trigger. Not "I can…"/"You can…".
 - Do **not** dump synonym lists, completeness bars, or anti-trigger novels into the description. Those belong in the body (loaded only after the skill is chosen). Over-broad WHEN is how a 65-skill catalog false-triggers and then hurts (Vercel; OpenAI Astra).
 - `user-invocable`: default true (shows in `/`). Set `false` only for background knowledge users should never slash.
-- `disable-model-invocation: true` for generic how-to the model already knows (commit message, rebase, coverage). Those stay slash-only so they do not auto-load. Keep auto-invoke for unique house workflows (`create-plan`, `post-flight`, `committing-on-shared-trunk`) **and** house stops that look generic but still bind (`test-driven` paste-RED, `deslopping` as the code-slop neighbor of `cleaning-ai-copy`).
+- `disable-model-invocation: true` for generic how-to the model already knows (commit message, rebase, coverage). Those stay slash-only so they do not auto-load. Keep auto-invoke for unique house workflows (`create-plan`, `post-flight`, `committing-on-shared-trunk`) **and** house stops that look generic but still bind (`test-driven` paste-RED, `deslopping` as the code-only neighbor of copy cleaning).
 
 ## Body conventions
 

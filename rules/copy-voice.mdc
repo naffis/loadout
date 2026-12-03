@@ -15,4 +15,4 @@ alwaysApply: false
 - Treat tells as a cluster, not one marker. One em dash is not proof.
 - No exclamation-mark enthusiasm.
 - Prefer concrete nouns and verbs over adjectives. Cut any sentence that doesn't add information.
-- Cleanup pass: skill `cleaning-ai-copy` / `/deslop-copy`. Catalog is `_shared/ai-copy-tells.md`.
+- Cleanup pass: the shared `deslop` skill (`~/projects/general/deslop`). Run `deslop check`, rewrite, check again.

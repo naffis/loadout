@@ -217,7 +217,7 @@ These were **generalized, public-safe** candidates synthesized from the sources 
 | `cutting-a-release`                  | Tag, changelog, release notes, publish                                        | —                                     | cut-a-release      |
 | `migrating-a-schema`                 | Reversible up/down migration with validation                                  | db-migration-safety                   | ship-a-feature     |
 | `deslopping`                         | Strip AI slop from a branch **code** diff                                     | base-conventions                      | ship-a-feature     |
-| `cleaning-ai-copy`                   | **done** — rewrite user-facing prose; scanner RECEIPT; not `deslopping`       | copy-voice, deslopping                | ship-a-feature     |
+| `cleaning-ai-copy`                   | pointer to the shared `deslop` skill; not `deslopping`                        | copy-voice, deslopping                | ship-a-feature     |
 | `onboarding-to-a-codebase`           | Senior-engineer Q&A tour of an unfamiliar repo                                | —                                     | onboard            |
 
 ### Meta skills (plugin: `meta`)

@@ -104,13 +104,13 @@ test("AC-17 copy-voice body is under 80 lines", () => {
   assert.ok(lines.length < 80, `copy-voice body is ${lines.length} lines`);
 });
 
-test("AC-06 getting-started routes cleaning-ai-copy", () => {
+test("AC-06 getting-started routes copy to the shared deslop skill", () => {
   const body = readFileSync(
     join(root, "plugins/core-engineering/skills/getting-started/SKILL.md"),
     "utf8",
   );
-  assert.match(body, /cleaning-ai-copy/);
-  assert.match(body, /\/deslop-copy/);
+  assert.match(body, /`deslop`/);
+  assert.match(body, /deslop check/);
 });
 
 test("getting-started routes search-visibility and requires install", () => {
@@ -123,12 +123,12 @@ test("getting-started routes search-visibility and requires install", () => {
   assert.match(body, /live HTML RECEIPT/);
 });
 
-test("AC-07 deslopping hands prose to cleaning-ai-copy", () => {
+test("AC-07 deslopping hands prose to the shared deslop skill", () => {
   const body = readFileSync(
     join(root, "plugins/core-engineering/skills/deslopping/SKILL.md"),
     "utf8",
   );
-  assert.match(body, /cleaning-ai-copy/);
+  assert.match(body, /shared `deslop` skill/);
   assert.match(body, /ChatGPT voice/);
 });
 
@@ -185,7 +185,7 @@ test("doctor warns skill descriptions over 400 chars", () => {
   assert.match(src, /house target/);
 });
 
-test("AC-20 cleaning-ai-copy description names deslop copy and deslopping", () => {
+test("AC-20 cleaning-ai-copy points at the shared deslop skill", () => {
   const body = readFileSync(
     join(
       root,
@@ -196,5 +196,6 @@ test("AC-20 cleaning-ai-copy description names deslop copy and deslopping", () =
   const desc = String(matter(body).data.description);
   assert.match(desc, /deslop copy/);
   assert.match(desc, /deslopping/);
-  assert.match(body, /Code-only slop/);
+  assert.match(body, /~\/projects\/general\/deslop/);
+  assert.match(body, /deslop check/);
 });

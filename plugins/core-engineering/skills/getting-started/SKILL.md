@@ -54,7 +54,7 @@ applies?", or loadout just loaded into an unfamiliar repo.
    - Approved a shallow fix / "do it correctly" → **`do-it-right`** (`/do-it-right`).
    - Strict test-first → **`test-driven`** (`/tdd`).
    - Large agent diff feels overbuilt → **`simplifying-code`** (`/simplify`) then review-build.
-   - Changelog / docs / UI strings sound like ChatGPT → **`cleaning-ai-copy`** (`/deslop-copy`). Not `deslopping`, not `/review`.
+   - Changelog / docs / UI strings sound like ChatGPT → the shared **`deslop`** skill (`~/projects/general/deslop`, `deslop check`). Not `deslopping`, not `/review`.
    - Public-page SEO / AIO / GEO / "get cited" → **`search-visibility`**
      (`loadout add search-visibility`): `auditing-search-visibility` (`/audit-search`)
      then `writing-citable-content` and/or `optimizing-for-discovery`

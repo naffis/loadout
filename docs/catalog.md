@@ -100,9 +100,9 @@ on, what to do, any decision). Details only if asked.
 | ------------------------ | ------------------------------------------------------------------------------------------------------------ | --------------------------------------- |
 | `reviewing-code-quality` | Maintainability audit: oversized files/functions, nesting, duplication, leaky boundaries, dead code, naming. | assess code health / before a big merge |
 | `refactoring-code`       | Behavior-preserving refactor behind a test net, in small reviewable moves.                                   | improving structure of existing code    |
-| `simplifying-code`       | Behavior-preserving clarity/YAGNI pass on the diff (distinct from `deslopping` and `cleaning-ai-copy`).      | "simplify" / `/simplify`                |
-| `deslopping`             | Remove AI-generated slop from a **code** diff (no behavior change). Prose → `cleaning-ai-copy`.              | after generating code, before review    |
-| `cleaning-ai-copy`       | Rewrite user-facing prose that still reads like a model. Quotes scanner RECEIPTs. Not `deslopping`.          | "deslop copy" / `/deslop-copy`          |
+| `simplifying-code`       | Behavior-preserving clarity/YAGNI pass on the diff (distinct from `deslopping` and copy cleaning).           | "simplify" / `/simplify`                |
+| `deslopping`             | Remove AI-generated slop from a **code** diff (no behavior change). Prose → shared `deslop` skill.           | after generating code, before review    |
+| `cleaning-ai-copy`       | Pointer to the shared `deslop` skill (`~/projects/general/deslop`). Not `deslopping`.                        | "deslop copy" / `/deslop-copy`          |
 
 ### Dependencies & data
 
@@ -248,7 +248,7 @@ Dispatch with "use the `<name>` subagent". They run in a fresh context and repor
 | `/deep-dive`               | Investigate a seed until one committed recommendation; last output is a paste-ready next prompt (runs `deep-dive`).                                                  |
 | `/tdd`                     | Strict red→green→refactor; no production code before pasted RED (runs `test-driven`).                                                                                |
 | `/simplify`                | Behavior-preserving clarity/YAGNI pass on the current diff (runs `simplifying-code`).                                                                                |
-| `/deslop-copy`             | Clean AI voice from user-facing prose (runs `cleaning-ai-copy`). Not `deslopping`. Registry id: `deslop-copy-cmd`.                                                   |
+| `/deslop-copy`             | Clean AI voice from user-facing prose (points to the shared `deslop` skill). Not `deslopping`. Registry id: `deslop-copy-cmd`.                                       |
 | `/quality-loop`            | Run one cycle of the product quality loop (routes to `exercising-the-product` / `reviewing-ui` / `recreating-a-design`; optional focus area argument).               |
 | `/changelog`               | Draft release notes from merged work since the last tag.                                                                                                             |
 | `/hunt-defects`            | Exhaustive census of a large named surface with no single known bug (runs `hunting-defects`). Registry id: `hunt-defects-cmd`.                                       |

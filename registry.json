@@ -633,7 +633,6 @@
       },
       "pairs_with": [
         "deslopping",
-        "cleaning-ai-copy",
         "refactoring-code",
         "review-build",
         "reviewing-code-quality",
@@ -954,8 +953,7 @@
         "size-limits",
         "no-any",
         "copy-voice",
-        "simplifying-code",
-        "cleaning-ai-copy"
+        "simplifying-code"
       ],
       "workflows": ["safe-refactor", "ship-a-feature", "plan-then-build"]
     },
@@ -967,12 +965,7 @@
       "managed": true,
       "tools": ["cursor", "claude"],
       "layer": "skill",
-      "pairs_with": [
-        "copy-voice",
-        "deslopping",
-        "simplifying-code",
-        "deslop-copy-cmd"
-      ],
+      "pairs_with": ["copy-voice", "deslopping", "deslop-copy-cmd"],
       "workflows": ["safe-refactor", "ship-a-feature", "plan-then-build"]
     },
     {
@@ -1833,7 +1826,7 @@
       "managed": false,
       "tools": ["claude", "cursor"],
       "layer": "command",
-      "pairs_with": ["cleaning-ai-copy", "deslopping", "simplifying-code"]
+      "pairs_with": ["cleaning-ai-copy", "deslopping"]
     },
     {
       "id": "session-handoff-cmd",
@@ -2750,7 +2743,6 @@
         "search-technical",
         "optimizing-for-discovery",
         "writing-citable-content",
-        "cleaning-ai-copy",
         "reviewing-ui",
         "audit-search-cmd",
         "search-visibility"
@@ -2775,7 +2767,6 @@
         "copy-voice",
         "optimizing-for-discovery",
         "auditing-search-visibility",
-        "cleaning-ai-copy",
         "search-visibility"
       ],
       "workflows": ["search-visibility"]

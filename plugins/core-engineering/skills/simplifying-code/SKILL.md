@@ -8,7 +8,7 @@ description: >
 # Simplify code
 
 Behavior-preserving clarity pass on this session/branch diff. Slop-only →
-`deslopping`. AI copy → `cleaning-ai-copy`. Planned extract → `refactoring-code`.
+`deslopping`. AI copy → shared `deslop` skill. Planned extract → `refactoring-code`.
 Audit, no edits → `reviewing-code-quality`.
 
 ## Workflow
@@ -33,6 +33,6 @@ Leave edits unstaged unless asked to commit.
 
 ## Pairs with
 
-- skills: `deslopping`, `cleaning-ai-copy`, `refactoring-code`, `review-build`, `reviewing-code-quality`, `writing-tests`
+- skills: `deslopping`, `refactoring-code`, `review-build`, `reviewing-code-quality`, `writing-tests`
 - rules: `no-shortcuts`, `refactor-discipline`, `size-limits`
 - commands: `simplify` (`/simplify`) — registry id `simplify-cmd`
