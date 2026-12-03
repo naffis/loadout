@@ -62,7 +62,7 @@ unless the user said "and fix."
 
 - rules: `people-first-content`, `no-search-spam`, `search-technical`
 - skills: `optimizing-for-discovery`, `writing-citable-content`,
-  `cleaning-ai-copy`, `reviewing-ui`
+  `reviewing-ui`
 - commands: `audit-search` (`/audit-search`); registry id `audit-search-cmd`
 - refs: `../_shared/evidence.md`, `../_shared/sources.md`,
   `../_shared/crawlers.md`, `references/checklists.md`

@@ -2,11 +2,8 @@
 description: Clean AI voice from user-facing prose without changing meaning.
 ---
 
-Run the `cleaning-ai-copy` skill in full. Scope to named paths or the session
-prose diff (`*.md` / `*.mdx`). Quote both scanner RECEIPTs. Do not invent a
-"% AI" score.
-
-Distinct from `deslopping` (code slop) and `simplifying-code` (YAGNI). This
-command is `/deslop-copy`. `/deslop` is not this command.
+Follow the shared `deslop` skill at `~/projects/general/deslop/skill/SKILL.md`:
+`deslop check <files>`, rewrite each hit, then `deslop check` again. A project's
+`.deslop-voice.md` applies on top. Code slop is `deslopping`, not this command.
 
 Focus / paths: $ARGUMENTS

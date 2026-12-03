@@ -18,11 +18,10 @@ Same change. No "docs later" ticket.
 | hard-to-reverse decision | `writing-an-adr` |
 | user/operator-visible | changelog |
 
-Grep the old name. Delete stale docs. Voice: `copy-voice` / `cleaning-ai-copy`.
+Grep the old name. Delete stale docs. Voice: `copy-voice` / `deslop check`.
 
 ## Pairs with
 
 - rules: `documentation-updates`, `docstrings-current`, `copy-voice`
-- skills: `writing-an-adr`, `auditing-doc-freshness`, `reviewing-and-shipping`,
-  `cleaning-ai-copy`
+- skills: `writing-an-adr`, `auditing-doc-freshness`, `reviewing-and-shipping`
 - workflows: `ship-a-feature`, `plan-then-build`, `ship-a-migration`, `safe-refactor`

@@ -13,7 +13,7 @@ Ad-hoc window. Structured weekly/retro → `weekly-review`.
 git log --author="$(git config user.email)" --since="<date>" --pretty="%h %s" --no-merges
 ```
 
-Outcomes, not a commit dump. No customer/PII. Voice: `copy-voice` / `cleaning-ai-copy`.
+Outcomes, not a commit dump. No customer/PII. Voice: `copy-voice` / `deslop check`.
 
 ## Pairs with
 

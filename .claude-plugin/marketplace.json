@@ -3,13 +3,13 @@
   "owner": {
     "name": "David Naffis"
   },
-  "version": "0.23.0",
+  "version": "0.24.0",
   "description": "Naffis agent loadout: general-purpose engineering skills, commands, agents, and rules.",
   "plugins": [
     {
       "name": "core-engineering",
       "source": "./plugins/core-engineering",
-      "version": "0.23.0",
+      "version": "0.24.0",
       "keywords": [
         "engineering",
         "git",
@@ -34,7 +34,7 @@
     {
       "name": "search-visibility",
       "source": "./plugins/search-visibility",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "keywords": [
         "seo",
         "aio",
@@ -48,7 +48,7 @@
     {
       "name": "meta",
       "source": "./plugins/meta",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "keywords": [
         "skills",
         "rules",

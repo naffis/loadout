@@ -11,7 +11,6 @@ uses:
     - auditing-search-visibility
     - writing-citable-content
     - optimizing-for-discovery
-    - cleaning-ai-copy
   commands:
     - audit-search-cmd
     - optimize-discovery-cmd
@@ -30,7 +29,8 @@ spam or invented scores.
    scanner RECEIPT (`source: url` when a URL was named). Use
    `auditing-search-visibility`. Report only until asked to fix.
 2. **Write.** Unique, extractable prose via `writing-citable-content`.
-   Then `cleaning-ai-copy` on the prose files.
+   Then `deslop check` the prose files and rewrite per the shared
+   `deslop` skill (`~/projects/general/deslop`).
 3. **Implement.** `/optimize-discovery` for metadata, SSR text, robots,
    and honest JSON-LD. Re-scan. Blockers must be 0 on scoped files.
 4. **Check.** Dispatch `reviewer` on the diff. Do not self-grade.

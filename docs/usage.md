@@ -83,8 +83,8 @@ thought (`deep dive: should we …` / `dig in: checkout double-charges`) runs
 `deep-dive`: classify, investigate, recommend. It does not implement.
 
 Code slop (narrating comments, `any`, over-abstraction) is `deslopping`.
-User-facing prose that still reads like a model is `cleaning-ai-copy` /
-`/deslop-copy`. Do not fold those jobs together. Do not treat Cursor `/review`
+User-facing prose that still reads like a model goes through the shared
+`deslop` skill (`~/projects/general/deslop`, `deslop check`). Do not fold those jobs together. Do not treat Cursor `/review`
 as a copy detector.
 
 Public-page discovery (SEO, Google AI Overviews / AIO, other-engine GEO) is

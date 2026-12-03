@@ -26,4 +26,4 @@ blog, changelog that doubles as marketing).
 - Commodity listicles ("7 tips anyone could write") are a miss. Either add
   proof only this team has, or do not publish.
 - After the draft, run `writing-citable-content` for extractable structure
-  and `cleaning-ai-copy` if the prose still sounds like a model.
+  and `deslop check` (the shared `deslop` skill) on the prose.
